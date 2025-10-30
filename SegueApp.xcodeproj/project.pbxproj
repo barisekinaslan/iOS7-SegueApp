@@ -16,6 +16,7 @@
 		70E60DB22BED55F70071EC73 /* SegueAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E60DB12BED55F70071EC73 /* SegueAppTests.swift */; };
 		70E60DBC2BED55F70071EC73 /* SegueAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E60DBB2BED55F70071EC73 /* SegueAppUITests.swift */; };
 		70E60DBE2BED55F70071EC73 /* SegueAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E60DBD2BED55F70071EC73 /* SegueAppUITestsLaunchTests.swift */; };
+		70E60DCB2BED57F50071EC73 /* SecondViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E60DCA2BED57F50071EC73 /* SecondViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,6 +50,7 @@
 		70E60DB72BED55F70071EC73 /* SegueAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SegueAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		70E60DBB2BED55F70071EC73 /* SegueAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegueAppUITests.swift; sourceTree = "<group>"; };
 		70E60DBD2BED55F70071EC73 /* SegueAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegueAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		70E60DCA2BED57F50071EC73 /* SecondViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -102,6 +104,7 @@
 				70E60D9A2BED55F50071EC73 /* AppDelegate.swift */,
 				70E60D9C2BED55F50071EC73 /* SceneDelegate.swift */,
 				70E60D9E2BED55F50071EC73 /* ViewController.swift */,
+				70E60DCA2BED57F50071EC73 /* SecondViewController.swift */,
 				70E60DA02BED55F50071EC73 /* Main.storyboard */,
 				70E60DA32BED55F70071EC73 /* Assets.xcassets */,
 				70E60DA52BED55F70071EC73 /* LaunchScreen.storyboard */,
@@ -258,6 +261,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				70E60DCB2BED57F50071EC73 /* SecondViewController.swift in Sources */,
 				70E60D9F2BED55F50071EC73 /* ViewController.swift in Sources */,
 				70E60D9B2BED55F50071EC73 /* AppDelegate.swift in Sources */,
 				70E60D9D2BED55F50071EC73 /* SceneDelegate.swift in Sources */,
